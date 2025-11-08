@@ -1,0 +1,16 @@
+{
+  "name": "restaurant-billing-website",
+  "version": "1.0.0",
+  "description": "Restaurant Billing Website with Menu Management",
+  "main": "client/index.html",
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview",
+    "install-all": "cd client && npm install"
+  },
+  "keywords": ["restaurant", "billing", "menu"],
+  "author": "",
+  "license": "ISC"
+}
+

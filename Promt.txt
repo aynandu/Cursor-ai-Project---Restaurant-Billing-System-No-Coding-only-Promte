@@ -1,0 +1,37 @@
+Building a  Website with Cursor ai with VS Code.using Promt
+
+In New Chat
+Choose Plan one enter the promt / plan . agent will do it duty.
+
+
+CRUD Operations - Create Read Update Delete
+
+Promte 1 - 
+=======
+I need to build a website for a Restarunt so the requirments are very simple.
+
+The Menu should  have like idly ,puttu, poori, cofee, dosai, vada, Pazhampori.
+
+SO the website should have Crud Operation.
+
+so bring images the billing should work when the user click the item should directly added to the cart and the bill.
+
+Features :
+Pay now button - QR Code
+Bill Print
+Clear Cart
+
+Monthly Sales Report
+Manage Menu
+
+using html css and js
+=====
+Promte 2
+======
+Data Persist on browser only view via Local Storage (simple , no server) and QR "Pay Now" Method by generic QR with order total + text(no real  payment integration)
+=====
+promte - 3
+==
+remove Tax 
+make it mobile  mobile responsive
+add images from any website
